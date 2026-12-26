@@ -5,6 +5,8 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { FiMail, FiLinkedin, FiTwitter } from 'react-icons/fi';
+import AiLabel, { aiLabelId } from '@/components/AiLabel';
+import { isRealisticAi } from '@/utils/aiPicture';
 
 export async function generateStaticParams() {
     return authors.map((author) => ({
@@ -113,17 +115,19 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
                             <Link
                                 key={post.slug}
                                 href={`/blog/${post.slug}`}
-                                className="bg-white rounded-2xl p-6 shadow-sm border border-black/5 hover:shadow-md transition-shadow"
+                                className="bg-white rounded-2xl p-6 shadow-sm border border-black/5 hover:shadow-md transition-shadow min-w-0 text-gray-900 [overflow-wrap:anywhere]"
                             >
                                 <div className="flex flex-col sm:flex-row gap-4 sm:gap-6">
                                     <Image
                                         src={post.image}
                                         alt={post.title}
+                                        aria-describedby={isRealisticAi(post.image) ? aiLabelId(post.image) : undefined}
                                         width={200}
                                         height={150}
                                         className="rounded-xl object-cover"
                                     />
                                     <div className="flex-1 min-w-0">
+                                        {isRealisticAi(post.image) && <AiLabel id={aiLabelId(post.image)} below />}
                                         <h3 className="text-2xl font-bold mb-2 hover:text-blue-600 transition-colors">
                                             {post.title}
                                         </h3>

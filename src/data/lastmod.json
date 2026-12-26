@@ -1,4 +1,12 @@
 {
+ "adverteren-of-vindbaarheid-rijschool-budget": {
+  "lastmod": "2026-11-27T02:29:43+01:00",
+  "sha256": "bb096f9bcab80a1e7ce968e2991406f14b63807e020d879bdc11a2e7023064b7"
+ },
+ "ai-assistent-rijschool-een-dag": {
+  "lastmod": "2026-12-09T03:57:32+01:00",
+  "sha256": "d7488beeadad14902c85235b01d8dca9069a03a5a2d4bb752c46d7670f5c085a"
+ },
  "ai-routing-proefles-prijsvraag-rijschool": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "b7929bfffee01a2560d0a0d7106fcb5c21284c51b8da7bbfbdaad8111928c2c6"
@@ -11,6 +19,10 @@
   "lastmod": "2026-11-12T19:35:54+01:00",
   "sha256": "5250255c2ff021e960993fa41bd6fa38c875f3bf728b76b5d88c813c4872bfcf"
  },
+ "antwoordservice-rijschool-kosten-mens-of-ai": {
+  "lastmod": "2026-12-16T05:06:46+01:00",
+  "sha256": "e324f47d914c1aa985e439fd13aba4d06eb465118ca583594b4a97053b918044"
+ },
  "antwoordservice-rijschool-uitbesteden-zelf-of-ai": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "da86a109546307dce385619732378ed1927229d1259c9a3437bbfc196d821de6"
@@ -20,80 +32,96 @@
   "sha256": "ee163a9a4a35310a868094d9903c2a5f1902af147eefecd0b611c8c52cda3585"
  },
  "belscript-rijschool-aanvraag-naar-inschrijving": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "d88cf27709e5b7e97f25dbde66786461697c64fea5d2ed4febb932a4b805dbef"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "fcd9c7d6a51ac3b590fb54845f8cf76582c0c34d78677f5c31d3def8a3b54c72"
  },
  "bereikbaarheid-rijschool": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "57230dcca779fc771c974b8812ec3706329c639c4748211a9622cb80df86f974"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "854a7cd1d232c500a53b324a8d1da4a4a53172562839b7075d826dd10997934a"
  },
  "beste-rijschoolsoftware-2026": {
-  "lastmod": "2026-11-12T19:35:54+01:00",
-  "sha256": "dd7535eb0bdabe9e764deecbe843ba823cf5b0a9b064ac29b2f7a429bbc95c9c"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "87ff7898bf9586ef66b6b2b7e93c5e47c58a67e7c1a42b9ff647b5d13fccb6a0"
  },
  "branding-rijschool": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "5b80cde64c2d7a6e9cb694e85116564d7a4c9c5c2042725b65a95a9646d8314f"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "1b6ddeb6d0afad937e8bf90008a6219c78c780dd02bbb819f8b7cdea28bde73f"
  },
  "chatbot-of-faq-pagina-rijschool-leads": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "3a6c6afff5bfb0306e227dd7a2c0d52b959f5642389fcaf546394dec9e5c486f"
  },
+ "chatbot-proefles-inplannen-rijschool": {
+  "lastmod": "2026-12-16T05:06:46+01:00",
+  "sha256": "40d807c98f762e391cce73db938cd1ed24e3bd58679b3aab8c35004534f9e73a"
+ },
  "chatbot-voor-rijscholen": {
-  "lastmod": "2026-07-25T18:44:19+02:00",
-  "sha256": "98c7ea6564b72d0f1e5e828c3e1d2155888148669c86f029d0d630d3f38adc9e"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "dd823743837fbf2b4dbe0ab30045f4253e9f390edc3d2634e87a0307b83094ee"
  },
  "concurrentieanalyse-rijschool": {
-  "lastmod": "2026-11-12T19:35:54+01:00",
-  "sha256": "80fe40ef6be0eb7703b452941a5e4c03dd42c775f15de6eae533aa3d97503bd6"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "a1b12d7af131361074f19b6c24a12ade310c8b11eaed013b5077b20e061eead3"
  },
  "cross-sell-rijschool-be-aanhanger-a-motor": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "550c09f19da46b0074fac020aa8c9840a62b34f7fb42479161aee96330fd4a08"
  },
+ "dm-naar-proefles-reageren-social-berichten-rijschool": {
+  "lastmod": "2026-11-25T03:45:23+01:00",
+  "sha256": "02e4d13e72f15e2f0673fe2fa5d3ac0c500fae0d71c714bacc24d045e7e3a697"
+ },
  "email-marketing-rijschool-leerlingen": {
-  "lastmod": "2026-11-12T19:35:54+01:00",
-  "sha256": "f13b9c81cbe2cbe5bc4e382d727c555d1479838968f07d2bf3e37014735186ef"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "087b6ff91962186219e64d8d318795e16cec7633abf5fb6a21b00d7c38949bdc"
  },
  "facebook-ads-rijschool-lokaal-adverteren": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "76198257f7bdcf1455f13e265c67454d0d0f4e8d1a13b0707e0d12748e730882"
+  "lastmod": "2026-11-15T16:23:06+01:00",
+  "sha256": "2359f6ec3b963406962755dcb2993d5bb42b015ef248b55b7fee8e02ceab9031"
+ },
+ "facebook-rijschool-ouders-tweede-doelgroep": {
+  "lastmod": "2026-11-26T18:48:51+01:00",
+  "sha256": "fc11e6520426dd6057a0bd9e8d3939058df153febccdc3a1b0c2381445e77258"
  },
  "geslaagde-leerlingen-posten-toestemming-privacy": {
   "lastmod": "2026-11-12T19:35:54+01:00",
   "sha256": "7ef169c8eda84f2b68dbdc562846777c0ae5f177ffc5941305a46a9fa689fa6f"
  },
  "gezakte-leerlingen-behouden-rijschool-switching-voorkomen": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "b8014790dbc55671f5c8017e2c2bf44b8fe37a3a19b3a09b09f171da8fbffb4d"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "76823b726b54f7d9d9774ea646ac7350a59bfd1ce673188f91d33736ac23bb74"
  },
  "google-ads-vs-seo-rijschool-meer-leerlingen": {
   "lastmod": "2026-11-12T19:08:58+01:00",
   "sha256": "89b0cb64bcc98b28cff794cdedb45105c0c9504534ddd9f223b65d8819edde2b"
  },
  "google-bedrijfsprofiel-diensten-rijschool": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "3a5a95719be463a9697e1268eab784a2c0646158d62e85b144f5156aa8f83482"
+  "lastmod": "2026-11-15T16:23:06+01:00",
+  "sha256": "acbd8707366283c8b2e930b098200fbc811fc976c747747632f2bd2767fe1b58"
  },
  "google-bedrijfsprofiel-rijschool": {
-  "lastmod": "2026-11-12T19:08:58+01:00",
-  "sha256": "82e61921672cf3418f1f6f489938bbbf9efbdf58f237fd51d3d4baf165942b77"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "c32fcbc6f7bb067ec376090c10e020567aefb5b522f69e98d1e6e8cac17bbd6b"
  },
  "google-bedrijfsprofiel-rijschool-vragen": {
   "lastmod": "2026-11-14T16:57:26+01:00",
   "sha256": "13a5f5f423a4cdaf1758d9f7927073f0e67fc8264c317d5e6e2e818043f47ee8"
  },
  "google-reviews-rijschool-meer-leerlingen": {
-  "lastmod": "2026-07-25T18:44:27+02:00",
-  "sha256": "9266807c6adb6d832a3b4a6490051785e096daa12c68f4af5a2835a55076983b"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "0921d96871ef0968fcbaa298ad9126deef0c685ab0b1e3aa72501ae6d21acecd"
  },
  "hoe-ai-rijscholen-helpt": {
-  "lastmod": "2026-11-12T19:35:54+01:00",
-  "sha256": "38c0504ef6025490fa4adb9428f9e19bd4d4352b0966250e2195895dd7c9af1f"
+  "lastmod": "2026-12-18T01:04:35+01:00",
+  "sha256": "92cd10b2e8389d1c5ee71cc7809e301a92ff32cb1c6172115c1df190ee3e6ece"
  },
  "hoe-rijscholen-ai-inzetten-meer-leerlingen-werven": {
-  "lastmod": "2026-11-12T19:35:54+01:00",
-  "sha256": "2bc12e844b55f0b09295b62736a1e00c0b2d14b1aa02fab06104c3a1c8eb4a53"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "08e3f34da6c8fff376d1f48844ba837d3a438a573e8419f6a364f6db31a2e3fd"
+ },
+ "inschrijfformulier-rijschool-website-minder-velden": {
+  "lastmod": "2026-11-26T18:48:51+01:00",
+  "sha256": "3346300a88babea145f2349a4ae7ed0e22f81708970e820e5deb3a9109bfc4dd"
  },
  "instagram-contentkalender-rijschool": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -104,20 +132,24 @@
   "sha256": "72d806fc3582b930a31ef1e0461634d229e5a3b77d5036424348527eeaa58ca6"
  },
  "klantcommunicatie-rijschool-leerlingen": {
-  "lastmod": "2026-11-12T19:08:58+01:00",
-  "sha256": "0684dddc0e00b6f6a163160aa655748a7ecb17bd0a3778fc313c043d8e9754c6"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "ad10be302eea6bf2ede035b0c5a605a79ca2ebcdee93e15b3c96e3528d8a7ae4"
+ },
+ "kosten-per-lead-rijschool": {
+  "lastmod": "2026-11-27T02:29:43+01:00",
+  "sha256": "bf8b3e46bba1955784df0afcfeb3fb5ead5c9679f763a248f3667c9f0a36ba25"
  },
  "lead-opvolging-rijschool-meer-leerlingen": {
-  "lastmod": "2026-11-12T19:08:58+01:00",
-  "sha256": "9c56775a013e52e64872fd797927975ffac6ef37da6d465a45aa63b88fa1ddcf"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "9fdadb9982143569d6cc8cde578daf61e7ccecd08734541bdf9bc3c1caf19e8b"
  },
  "leadgeneratie-rijschool": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "7ea50038daafb8d2d755f2c733eed09ce870cdf54bc168aa6182869981326eba"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "d624dd74c6cfa93274fffce0da0b861ec29ae41f49f26745fe127197de3b3926"
  },
  "leads-opvolgen-rijschool": {
-  "lastmod": "2026-11-12T19:35:54+01:00",
-  "sha256": "c489e2439887e84c39d1c3a4cb71ede0dd589ec28d2074eb4ed91ccc2ce7b01e"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "bb6a6f39cf41a9fdbc3a3db0f8b9953daccb91bd95f87b217bec3a6708a3ebcc"
  },
  "leerling-historie-bijhouden-rijschool-crm": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -136,32 +168,32 @@
   "sha256": "7da48bfa2ed7989c29434014f3932fc3d9833fe9ce2df16cedc39cc43226f9f5"
  },
  "lesuitval-rijschool-voorkomen": {
-  "lastmod": "2026-11-12T19:35:54+01:00",
-  "sha256": "504bcd85027e6e38a4b16120bd5f1e3223ad059631331291105916ddad0c6d68"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "7907de297400fc6acb8207540c187983c19ec14bed20ca9b22df57070ff97e6f"
  },
  "live-chat-vs-ai-chatbot-rijschool-avondaanvragen": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "606096bd10cab24819aaa807ff480c385fcaa8c8632f7552b029930eaafd1080"
  },
  "lokale-seo-rijschool-paginas-per-stad": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "448db9dbc4c51029ed7a35c60a57a2a929760582cbf912dcdfbe26c4025a0628"
+  "lastmod": "2026-11-15T16:23:06+01:00",
+  "sha256": "47ca3a8e0e5a0f0ff4f7fa60cdd0606b1bd56a989e5453b9a5f4f95b5b6363e8"
  },
  "meer-google-reviews-voor-je-rijschool": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "2b2ebd4797a03feff4d6440b8b557609f49d96bd0f2094badebccc57efdc5a2f"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "ea6d85b1c287fdc8f420e92d721fcd4a40e5149913e3a75c790d511a053a4d46"
  },
  "meertalige-ai-telefonist-rijschool": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "f1cbad58fbfcf64fc180b6c26a4e2febc6b3184cdfe455bb28c15efc6977a958"
  },
  "mond-tot-mondreclame-rijschool-stimuleren": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "af08b9aa969d8a24d66d98afdfb30327818250ea472d3a5e3a26742c6471594b"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "c7872c533039ec89c2006c5b91bfa14a9d74490cfbe4a6b8c8548ff21fb769d9"
  },
  "nazorg-rijschool-na-het-rijbewijs": {
-  "lastmod": "2026-11-12T19:35:54+01:00",
-  "sha256": "2e6e1a967f921e89ff9d56a7e7585659d099fdc8b65f497baa0673f7b668b315"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "5a8730a9754290c338f4bca67b174ac807f832c8ca88d7401ae91bbc7bf375f3"
  },
  "negatieve-review-rijschool-ai-antwoord": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -175,6 +207,10 @@
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "1212d77aaf8dac7ccfe9380403cc9c487261bae4a5ede14dbed03b9ef30063d8"
  },
+ "nieuwe-instructeur-inwerken-rijschool": {
+  "lastmod": "2026-12-23T02:33:07+01:00",
+  "sha256": "b46c8f7f801cc84984c072d1fedfa2e68c6f6c763a80271630f6727722c15fa3"
+ },
  "no-shows-rijles-kosten-voorkomen": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "a74b92b1e354798abee61f224ae656d46c83147a2f61b38aa89e3028f15c6ca7"
@@ -184,12 +220,12 @@
   "sha256": "66ee5a977ed450ed4e62186caac1aee7faa10ff5cb9afae589ec49715c32bb62"
  },
  "online-reputatie-rijschool": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "71fea72d2624045772c5685bee78301115b3ccae7240dff1d481ff714f2a83f2"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "a68b033d7c0c96068ed26f6e5daada6ef209dd0dceb0a416f07a227f422b50e0"
  },
  "ouder-communicatie-rijschool-voortgangsupdates": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "034e5ff4597f996cf26868629c92c60f5568b5b2b6f2a14c1961405c59b2d447"
+  "lastmod": "2026-11-15T16:23:06+01:00",
+  "sha256": "c75fb212a63701baca73b05835fc9dc32fe345fbe33f609797e833143eb9aab0"
  },
  "planningsoftware-rijscholen-planning-niet-marketing": {
   "lastmod": "2026-11-15T05:58:23+01:00",
@@ -200,12 +236,12 @@
   "sha256": "b9869900cfca3c32272442db73e8d12d2bc8a72c7c7ec7e2cb91f025eac49b92"
  },
  "proefles-conversie-rijschool": {
-  "lastmod": "2026-11-12T19:35:54+01:00",
-  "sha256": "2d1c8a911cd14e41e500bd3ac486748cec5c8926557559a82a73644495ab7473"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "7f928d3259ff97c83a2ad461b0bca0d246df438827070763442db9ae43762edb"
  },
  "review-strategie-rijschool": {
-  "lastmod": "2026-11-12T19:35:54+01:00",
-  "sha256": "9fc528d629e5968ad3511371c61c10f8c9e1a3fff3d4fbf6b6421bd5b620d4e8"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "7c47ba5b1b70736143b184e2529b2d6a1af7b0f16357b16b44e4df497336e263"
  },
  "review-timing-rijschool-welk-moment": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -216,16 +252,16 @@
   "sha256": "97b59b5421db07e25f1a407ac26cbcc5288065f935d78f42d466509e423f7820"
  },
  "rijbewijs-traject-7-communicatiemomenten": {
-  "lastmod": "2026-11-12T19:35:54+01:00",
-  "sha256": "210c7fe8845774cb518b5e082bed52944ae411ddc888ee2ddc1c6dcf0110014a"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "c8bd747ae413d2dc7d0136da63a3ffe24d356210879ab7c9326125d8fade556f"
  },
  "rijbewijs-traject-leerlingen-vasthouden-rijschool": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "7bcfce130be10f43e4e4a27bdbe01c600a9286c8eb48092d92600b511bcb7ce7"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "07ccf754c38a5fe04c518925d24daf83f3052e0723c45b87f4aa81991458ec4d"
  },
  "rijlesprijzen-website-transparantie": {
-  "lastmod": "2026-07-25T18:45:05+02:00",
-  "sha256": "44cc1287a11577c0076105805d9b12ab0029b45cdb79cce029424067e17499f9"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "5910d16c4df75fc4bf705e2a43e175d21bceb9f8aea42179a406c0ee92b73c28"
  },
  "rijschool-automatiseren-administratie": {
   "lastmod": "2026-11-12T19:35:54+01:00",
@@ -252,8 +288,8 @@
   "sha256": "1e78198da21ec7d81c925b12f31f0e45a44e93559f1605944c7bc9b0930e76c0"
  },
  "rijschool-no-shows-rijlessen-voorkomen": {
-  "lastmod": "2026-11-12T19:08:58+01:00",
-  "sha256": "4305f42b1653c41dadaad663799468894de32cd056862635061b05cfe93654a3"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "cb4979669e899ae81a257fab64b356a61f98b3a0c19c150c2034d9880906bf20"
  },
  "rijschool-reviews-leerlingen-verzamelen": {
   "lastmod": "2026-11-12T19:08:58+01:00",
@@ -264,8 +300,8 @@
   "sha256": "622b99474a8894c62ac647774bd80e18573e89da04828e48d08746d557b5f79d"
  },
  "rijschool-slagingspercentage-tonen-website-marketing": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "c9ebdb3793c5768dbb0689828499f52cf2904ca5f1d3ee97453f011ef29312fb"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "bf3760062b58bfec29bdd013f31950ffeadafc8500f703c3be9eed148dfc62b5"
  },
  "rijschool-software-migreren-data-overzetten": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -276,44 +312,52 @@
   "sha256": "6385224569b9dbbd57cc413fa9b571ac1293e7f2755a6c6ea600ddd0d0e22782"
  },
  "rijschool-vindbaar-chatgpt-ai-search": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "d0afc8528c32dac52866ceaedf5e6a49ec756241baa1ae040cd80032c1429ce2"
+  "lastmod": "2026-11-15T16:23:06+01:00",
+  "sha256": "241d43f35b0c1c261ba86c952bc47469653f4ab86885fda46d2bd1dc7865aabd"
+ },
+ "rijschool-zichtbaar-nieuw-werkgebied": {
+  "lastmod": "2026-12-21T01:48:01+01:00",
+  "sha256": "c2b8f4e8f08e8d18eb0d573fd1750d21ed6d3d284ae48354f382964172176f7f"
  },
  "rijschoolai-vs-personeel": {
   "lastmod": "2026-11-12T19:35:54+01:00",
   "sha256": "6ba891810b45bc8ed9f07dfaa751aa7cda4e699840cba023b46830ee2fffc0f0"
  },
  "rijschoolwebsite-conversie-inschrijving": {
-  "lastmod": "2026-11-12T19:08:58+01:00",
-  "sha256": "5baa93c01b46670161b6917de2cc1b08cf3b6abb0884ac6a733a868dfe85c7e5"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "47f6232428ac23df443183bd755206c2b968281074cdfd323989756ea8531ed1"
  },
  "samenwerken-als-rijschool-partners": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "79238c7f0dc6fec0451a197a2293f0ae41b970cef7f8a3522129d226b9740678"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "2426a45dc1c8b1739235412c3d44bf555f15c32210fda1bf9fd36d5ae0f84d2a"
  },
  "schema-markup-rijschool-ai-velden": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "2e66c49ecba2de07f9797cf4c5e3f2773a470b548010a2b8abb86104b3123346"
  },
  "seizoensmarketing-rijschool-leerlingen": {
-  "lastmod": "2026-11-12T19:35:54+01:00",
-  "sha256": "76c0283d0f6a3ee3e63f8bada9953db9327d3b1c368c575a0e4c32e71578268d"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "2f0182767ab34d9dc6b59a540306e595fde6f4ebd6b767d5771079adedbbe5d4"
  },
  "seo-rijschool-meer-leerlingen": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "2552ad2f6332dc0544062dd40943d88455d386b4f59bcda7d8f614c798d82c18"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "27f55aec03c1ed6d768bc65a54cdcc810ff5626f3016eb3c84f014938b1fbbe4"
  },
  "slagingspercentage-onder-gemiddeld-rijschool": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "ad6d1d41b8cd286e0c68ebfdc421724e04e66698385179f51f121386fb2efcd4"
+  "lastmod": "2026-11-15T16:23:06+01:00",
+  "sha256": "7b85bdcae56451d50f10a42a3286561302d192299a1ed08e3ff66aedc1c00415"
  },
  "slagingspercentage-rijschool-verhogen": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "4acd851965dc1f11b1ea4e538386454c3b8e8afefd6c67788ba9e8106cf95363"
  },
+ "social-media-resultaat-meten-rijschool": {
+  "lastmod": "2026-12-01T00:42:15+01:00",
+  "sha256": "53e66f9ea70b4556d15f72638f68fee241e164e81362c0efdc6c8e0aab4ec584"
+ },
  "social-media-rijscholen-leerlingen": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "33bbc24df78af2d2492aa73703ed3ebb1c81b21819d9786cb93e02bcae3a5f88"
+  "lastmod": "2026-12-04T03:20:18+01:00",
+  "sha256": "69101f504ee1ec0922f52398ff6ee75b93ccd0ee7d05a3b14a69e52cec1c3361"
  },
  "social-media-rijschool-meer-leerlingen": {
   "lastmod": "2026-11-12T19:08:58+01:00",
@@ -324,12 +368,12 @@
   "sha256": "eab438acc13a224fa85e2737bc3e23a3d4d6451c421bb4e24200edd664287ecf"
  },
  "specialiseren-rijschool": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "0abc0d7f666813e2ab52b88fc2a97dc2e2858e8cef8beb1ea93ef51f65f4271a"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "65ccc3b1cd9ce4a0b6e7a15b26bc739fe0ee8b0f989b7b3ea8d2102168e8cdec"
  },
  "theorie-examen-tips-rijschoolblog": {
-  "lastmod": "2026-11-12T19:35:54+01:00",
-  "sha256": "4ba43dc181f8fbffe789b860c3befcd11f7a3a40b6863fcc1753afbffe8a08c2"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "954d3b380c21a9577a2aae6760af539f66f7a25811c2d4a753eb848c687fb5b4"
  },
  "tiktok-rijschool-video-formats-proeflessen": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -340,8 +384,8 @@
   "sha256": "5e0f0f061b28b6cb55ea028b8cf8ce4c7eba3226265f48a9828ce59253503a38"
  },
  "vindbaarheid-rijschool-meer-leerlingen": {
-  "lastmod": "2026-11-12T19:35:54+01:00",
-  "sha256": "9f16d6327d63e102a2f23fc9bdb1eb71b9aba906662ce3eb9823689cbb268ce9"
+  "lastmod": "2026-11-20T16:10:29+01:00",
+  "sha256": "bf9a49261fa5191d2b916b742fb5cbf8a8e9c92260e709fa829501f8f4242210"
  },
  "voice-ai-vs-voicemail-rijschool-proeflessen": {
   "lastmod": "2026-11-12T19:35:54+01:00",
@@ -355,9 +399,17 @@
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "02c18ac6125c6bf813b8fd81fcccc9be1d03dbbeacab39c4c60b4538ce7d5ee9"
  },
+ "wachttijd-communiceren-rijschool-vol": {
+  "lastmod": "2026-11-27T02:29:43+01:00",
+  "sha256": "3eb1c602b31cb775e693ffb41eeced14305ded046e40af849e12401e4679a433"
+ },
  "wat-is-chatgpt-hoe-gebruik-je-het-als-rijschool": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "32021c3745cc00c86d476b955455792d5b6979f5b46c3270d57a89ae8ca321a1"
+  "lastmod": "2026-12-16T05:06:46+01:00",
+  "sha256": "549b043fea5c91fe4af1a3b108df5470c4a44e44d7b8fe5b6fb6634789cf5f82"
+ },
+ "welk-kanaal-eerst-rijschool-weinig-tijd": {
+  "lastmod": "2026-12-07T02:45:18+01:00",
+  "sha256": "49ee75ac4217c4db37c7a283e245f58b36b64b655478660f6807cf872aad7b83"
  },
  "welke-vragen-rijschool-chatbot-beantwoorden": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -372,7 +424,11 @@
   "sha256": "8f6720ceb159f6af2eb3ec1e68bcc7394ae4856c8ea87012050e24adfea8c3d8"
  },
  "wrm-keurmerk-tonen-rijschool-website-trust-signalen": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "6fdd324571c57d720a4ba4aa0d94e81a2fe26e401be3f95b042cc3d91809021e"
+  "lastmod": "2026-11-15T16:23:06+01:00",
+  "sha256": "0052b17e940f9bd6b34e163df261b8ec90a9feb9406c47888cc5491a2470c881"
+ },
+ "zoekposities-lezen-rijschool-search-console": {
+  "lastmod": "2026-12-02T01:17:03+01:00",
+  "sha256": "f9abee10fed9fb200d059e71e18d4e809a7d2b8ba7e9e2223f46636e227e489d"
  }
 }
