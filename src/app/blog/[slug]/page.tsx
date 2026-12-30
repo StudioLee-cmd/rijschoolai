@@ -8,6 +8,8 @@ import { getAuthorBySlug } from '@/data/authors';
 import { siteDetails } from '@/data/siteDetails';
 import Container from '@/components/Container';
 import BlogContent from '@/components/BlogContent';
+import { articleLayout, arrangeArticle } from '@/utils/articleLayout';
+import '@/utils/articleLayout.css';
 import ArticleRelated, { prepareArticleEnding } from '@/components/ArticleRelated';
 import ArticleScanCta from '@/components/ArticleScanCta';
 import { scrollableWide } from '@/utils/articleHtml';
@@ -64,6 +66,7 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
     const articleHtml = scrollableWide(await getPostHtml(slug));
     const allPosts = getAllPosts();
     const { contentHtml, recommendation } = prepareArticleEnding(post, allPosts, articleHtml, SITE_URL);
+    const layout = articleLayout(slug);
     const heroIsAi = isRealisticAi(post.image);
     const author = getAuthorBySlug(post.authorSlug);
 
@@ -114,9 +117,10 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
                     </Link>
                 </div>
 
-                <div className="relative h-[200px] md:h-[400px] w-full rounded-2xl overflow-hidden mb-8 shadow-sm">
+                <div data-cover={layout?.cover}>
+                    <div className="relative h-[200px] md:h-[400px] w-full rounded-2xl overflow-hidden mb-8 shadow-sm" data-plate>
                     <Image
-                            src={post.image}
+                            src={post.image} sizes="(min-width: 960px) 768px, 100vw"
                             alt={post.title}
                             fill
                             className="object-cover"
@@ -126,7 +130,8 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
                         {heroIsAi && <AiLabel id={aiLabelId(post.image)} />}
                 </div>
 
-                <div data-article-body className="max-w-3xl mx-auto" style={{ overflowWrap: 'break-word', hyphens: 'auto' }}>
+                <div data-heading>
+                    <div data-article-body className="max-w-3xl mx-auto" style={{ overflowWrap: 'break-word', hyphens: 'auto' }}>
                     <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 text-[var(--foreground)] leading-tight">
                         {post.title}
                     </h1>
@@ -157,7 +162,13 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
                         </div>
                     </div>
 
-                    <BlogContent content={labelPictures(contentHtml)} />
+                    </div>
+                    </div>
+                </div>
+                <div className="max-w-3xl mx-auto" data-story={layout?.cover} data-summary={layout?.summary}
+                     data-quote={layout?.quote} data-table={layout?.table} data-related={layout?.related}>
+                    <BlogContent content={labelPictures(arrangeArticle(contentHtml, post.image, layout))} />
+                    {layout?.related === "before" && <ArticleRelated current={post} posts={allPosts} recommendation={recommendation} />}
 
                     <ArticleScanCta />
 
@@ -184,7 +195,7 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
                         </div>
                     )}
 
-                    <ArticleRelated current={post} posts={allPosts} recommendation={recommendation} />
+                    {layout?.related !== "before" && <ArticleRelated current={post} posts={allPosts} recommendation={recommendation} />}
                 </div>
             </Container>
         </div>

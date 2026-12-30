@@ -1,0 +1,18 @@
+{
+  "intake-script-ai-telefonist-proefles-aanvraag": {
+    "cover": "right",
+    "position": "left",
+    "quote": "wide",
+    "related": "after",
+    "summary": "first",
+    "table": "inline"
+  },
+  "seo-uitbesteden-rijschool-bureau-freelancer-zelf": {
+    "cover": "left",
+    "position": "wide",
+    "quote": "wide",
+    "related": "after",
+    "summary": "first",
+    "table": "wide"
+  }
+}
