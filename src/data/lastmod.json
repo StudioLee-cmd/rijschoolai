@@ -132,7 +132,7 @@
   "sha256": "72d806fc3582b930a31ef1e0461634d229e5a3b77d5036424348527eeaa58ca6"
  },
  "intake-script-ai-telefonist-proefles-aanvraag": {
-  "lastmod": "2026-12-30T07:51:21+00:00",
+  "lastmod": "2026-12-30T08:51:33+01:00",
   "sha256": "9f9af31db39dc87c5229bfd3aec226cf549feb8c13f1d4a8bf9b5abd3a8a4e9d"
  },
  "klantcommunicatie-rijschool-leerlingen": {
@@ -240,8 +240,8 @@
   "sha256": "b9869900cfca3c32272442db73e8d12d2bc8a72c7c7ec7e2cb91f025eac49b92"
  },
  "proefles-conversie-rijschool": {
-  "lastmod": "2026-11-20T16:10:29+01:00",
-  "sha256": "7f928d3259ff97c83a2ad461b0bca0d246df438827070763442db9ae43762edb"
+  "lastmod": "2027-01-01T00:21:27+00:00",
+  "sha256": "343c27ec25adbdb3433c335d405d9b912c94a575d5f975ffef0d267f4b0bb482"
  },
  "review-strategie-rijschool": {
   "lastmod": "2026-11-20T16:10:29+01:00",
@@ -348,7 +348,7 @@
   "sha256": "27f55aec03c1ed6d768bc65a54cdcc810ff5626f3016eb3c84f014938b1fbbe4"
  },
  "seo-uitbesteden-rijschool-bureau-freelancer-zelf": {
-  "lastmod": "2026-12-30T07:51:21+00:00",
+  "lastmod": "2026-12-30T08:51:33+01:00",
   "sha256": "fedde2282f560d2b64d36a804c3692ee0c6137e455f1386b3e5cd6e1150990ff"
  },
  "slagingspercentage-onder-gemiddeld-rijschool": {

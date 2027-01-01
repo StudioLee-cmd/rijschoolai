@@ -1,3 +1,4 @@
+import ArticleDates from '@/components/ArticleDates';
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -151,7 +152,7 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
                         )}
                         <div className="flex items-center gap-2 whitespace-nowrap">
                             <FiClock size={18} />
-                            <span>{new Date(post.date).toLocaleDateString("nl-NL", { timeZone: "Europe/Amsterdam", year: 'numeric', month: 'long', day: 'numeric' })}</span>
+                            <ArticleDates written={post.date} updated={post.updated} />
                         </div>
                         <div className="flex flex-wrap gap-2">
                             {post.tags.map(tag => (
